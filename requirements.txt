@@ -1,0 +1,8 @@
+# Core NIST SP 800-232 Ascon AEAD library
+ascon>=0.0.9
+
+# Pure-Python NIST FIPS 203 ML-KEM-768 implementation (provides deterministic _keygen_internal)
+kyber-py>=1.0.1
+
+# Optional high-speed C/AVX2 ML-KEM-768 backend (install liboqs C library first; see README.md):
+# liboqs-python>=0.12.0
